@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Baixando o Código Lab…</title>
+<link rel="icon" href="icone.png">
+<style>
+body { margin: 0; min-height: 100vh; display: grid; place-items: center; background: #0e1018; color: #eceef6; font: 18px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, Ubuntu, sans-serif; text-align: center; padding: 20px; }
+img { width: 96px; } h1 { font-size: 28px; margin: 12px 0 6px; } p { color: #9aa1bd; max-width: 520px; margin: 8px auto; }
+a { color: #3ddc97; font-weight: 700; } .caixa { background: #161926; border: 1px solid #262b3f; border-radius: 16px; padding: 28px 24px; }
+</style>
+</head>
+<body>
+<div class="caixa">
+  <img src="icone.png" alt="">
+  <h1 id="tit">Seu download vai começar…</h1>
+  <p id="txt">Se não começar sozinho, <a id="link" href="index.html">clique aqui</a>.</p>
+  <p>Depois, abra o arquivo baixado. <a href="index.html#instalar">Veja como instalar</a>.</p>
+</div>
+<script>
+  // link curto para mandar no WhatsApp: já baixa o arquivo certo para o sistema da pessoa
+  const ua = navigator.userAgent, celular = /Android|iPhone|iPad/i.test(ua), linux = /Linux|X11/i.test(ua) && !celular;
+  const base = 'https://github.com/HZTDavi/codigo-lab-download/releases/latest/download/';
+  const url = linux ? base + 'CodigoLab-Linux.deb' : base + 'CodigoLab-Instalador-Windows.exe';
+  if (celular) { document.getElementById('tit').textContent = 'O Código Lab é para computador'; document.getElementById('txt').innerHTML = 'Abra este mesmo link no <b>computador</b> (Windows ou Linux) para baixar e instalar.'; }
+  else { document.getElementById('link').href = url; setTimeout(() => { location.href = url; }, 700); }
+</script>
+</body>
+</html>
