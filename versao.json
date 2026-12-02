@@ -1,4 +1,7 @@
 {
-  "versao": "1.1.0",
-  "notas": []
+  "versao": "1.2.0",
+  "notas": [
+    "Ativação automática: digite o e-mail da compra, sem precisar de chave.",
+    "O app avisa quando sair versão nova."
+  ]
 }
