@@ -1,9 +1,7 @@
-# Código Lab — download
+# Código Lab
 
-Aprenda HTML, CSS, JavaScript, PHP e Python do zero, fazendo. Gratuito e funciona sem internet.
+Aprenda HTML, CSS, JavaScript, PHP e Python do zero, fazendo.
 
-**Página de download:** https://hztdavi.github.io/codigo-lab-download/
+O Código Lab é vendido pela Hotmart. Quem comprou baixa o programa pela área de membros.
 
-- Windows 10/11: [CodigoLab-Instalador-Windows.exe](https://github.com/HZTDavi/codigo-lab-download/releases/latest/download/CodigoLab-Instalador-Windows.exe)
-- Ubuntu/Mint/Debian: [CodigoLab-Linux.deb](https://github.com/HZTDavi/codigo-lab-download/releases/latest/download/CodigoLab-Linux.deb)
-- Outro Linux: [CodigoLab-Linux.AppImage](https://github.com/HZTDavi/codigo-lab-download/releases/latest/download/CodigoLab-Linux.AppImage)
+Este repositório guarda os instaladores das versões e o `versao.json`, que o app consulta para avisar quando sai versão nova.
